@@ -95,7 +95,7 @@ text-wrap:balance;}
 /* ── prose ── */
 .rule{border:0;border-top:1px solid var(--rule)}
 .prose{padding:64px 0;max-width:60ch}
-.prose .eyebrow{
+.eyebrow,.prose .eyebrow{
   font-family:"IBM Plex Serif",Georgia,serif;font-size:.74rem;font-weight:500;
   letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-bottom:10px;
 }
@@ -136,6 +136,8 @@ text-wrap:balance;}
 .knot{fill:var(--ink-soft)}
 .forget{fill:none;stroke:var(--line);stroke-width:1.3;stroke-dasharray:5 7;opacity:.8}
 
+.eyebrow-credo{margin:58px 0 0}
+.eyebrow-credo + .credo{padding-top:4px}
 .credo{
   font-family:"IBM Plex Serif",Georgia,serif;
   font-size:clamp(1.25rem,2.4vw,1.7rem);line-height:1.4;
@@ -145,7 +147,8 @@ text-wrap:balance;}
 /* ── form ── */
 .signup{padding:64px 0 80px;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:56px}
 .signup h2{font-family:"IBM Plex Serif",Georgia,serif;font-weight:400;font-size:1.5rem;line-height:1.3}
-.signup .caveat{margin-top:16px;color:var(--ink-soft);max-width:38ch}
+.signup .caveat{margin-top:16px;color:var(--ink-soft);max-width:44ch}
+.signup .caveat strong{color:var(--ink);font-weight:500}
 
 .mailto{
   display:inline-block;font-family:"IBM Plex Serif",Georgia,serif;
@@ -186,6 +189,7 @@ footer a:hover{border-color:var(--gold)}
   .idea{r:2.4}
   .idea-gold{r:3.4}
   .credo{padding:44px 0;max-width:none;font-size:1.35rem}
+  .eyebrow-credo{margin-top:44px}
   .prose h2{font-size:1.35rem}
   .signup{grid-template-columns:1fr;gap:32px;padding:48px 0 60px}
   .prose{padding:42px 0}
@@ -199,6 +203,7 @@ footer a:hover{border-color:var(--gold)}
   .hero p{font-size:1rem}
   .prose{padding:36px 0}
 .credo{padding:38px 0;font-size:1.25rem}
+  .eyebrow-credo{margin-top:38px}
   .pull{font-size:1.15rem;padding-left:18px;margin:26px 0}
   .signup{padding:40px 0 52px}
   button{width:100%;justify-self:stretch;padding:15px 22px;text-align:center}
@@ -303,6 +308,7 @@ footer a:hover{border-color:var(--gold)}
   </svg>
 
   <section class="prose">
+    <p class="eyebrow">Inside the system</p>
     <h2>One of the tools</h2>
     <p>Reality Distance controls how far an idea is allowed to drift from what's practical.</p>
 
@@ -362,6 +368,7 @@ footer a:hover{border-color:var(--gold)}
   </svg>
 
   <section class="prose">
+    <p class="eyebrow">Finding the best ideas</p>
     <h2>A gold mine, not a search engine</h2>
     <p>An enormous space of journeys raises an obvious question: how do you avoid drowning
        in ideas?</p>
@@ -396,6 +403,7 @@ footer a:hover{border-color:var(--gold)}
     <circle class="stage-tick" cx="438" cy="34" r="4"/>
   </svg>
 
+  <p class="eyebrow eyebrow-credo">Where we are today</p>
   <p class="credo">This is no longer a vision. The first stage — finding the idea no one has
      had yet — already works, and companies can ask for a taste. Next, we're teaching the
      system to draw: sketches and diagrams that turn ideas into concrete engineering
@@ -600,7 +608,8 @@ footer a:hover{border-color:var(--gold)}
     <p>The same process scales to thousands, even millions, of journeys — across every one of
        those problems. And the further ideas travel, the more original the ground they reach.</p>
 
-    <p>Companies can <a class="inline" href="#keep-me-posted">ask to see the full results</a>.</p>
+    <p>Companies can <a class="inline" href="#keep-me-posted">ask to see the full results</a> —
+       shared with the founder's permission, after he took the ideas he chose to pursue.</p>
   </section>
 
   <hr class="rule">
@@ -617,9 +626,19 @@ footer a:hover{border-color:var(--gold)}
 
   <section class="signup" id="keep-me-posted">
     <div>
+      <p class="eyebrow">Get in touch</p>
       <h2>Ask for a taste</h2>
-      <p class="caveat">Full access is still limited, but companies can get an early look. Write
-         to me and I'll be in touch.</p>
+      <p class="caveat">In this pilot phase, we're taking on only a small number of selected
+         companies, at no cost — an early look at technology that isn't on the market yet. You'll work
+         directly with me, and your problem can help shape what the system becomes.</p>
+      <p class="caveat">You don't need to share anything confidential. Every industry has
+         well-known problems that are still waiting for a better answer — bring one of those.
+         Your results stay yours: we keep them confidential and share nothing without your
+         permission. There's nothing to lose.</p>
+      <p class="caveat"><strong>Investors and business partners:</strong> the core technology is
+         built and working. I'm a builder, not a salesperson — so the next step is finding the
+         right people to take it to market. It's early, which is exactly when the right partner
+         can shape what this becomes. If that might be you, I'd like to hear from you.</p>
     </div>
 
     <div>
