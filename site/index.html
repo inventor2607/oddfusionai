@@ -112,6 +112,9 @@ text-wrap:balance;}
 .stage-now{fill:none;stroke:var(--plasma);stroke-width:2.2;opacity:.45}
 .idea{fill:var(--line);opacity:.8}
 .idea-gold{fill:var(--gold)}
+.band.name-band{margin:-6px 0 46px}
+.eyebrow-sub{margin:38px 0 0}
+.eyebrow-sub + .caveat{margin-top:8px}
 .band.taste{margin:30px 0 4px}
 .steps{list-style:none;margin-top:22px}
 .steps li{color:var(--ink-soft)}
@@ -625,20 +628,31 @@ footer a:hover{border-color:var(--gold)}
        journeys meet.</p>
   </section>
 
+  <svg class="band name-band" viewBox="0 0 460 104" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path class="arc" d="M16,14 C70,10 96,44 128,40 C164,35 150,8 126,14 C104,20 118,52 170,56 C230,61 268,54 318,52"/>
+    <path class="arc" d="M30,94 C92,98 140,72 186,84 C236,97 262,64 318,52"/>
+    <path class="traj-gold" d="M318,52 C356,50 392,44 432,40"/>
+    <circle class="seed" cx="16" cy="14" r="3.4"/>
+    <circle class="seed" cx="30" cy="94" r="3.4"/>
+    <circle class="ring-gold" cx="432" cy="40" r="11" style="opacity:.45"/>
+    <circle class="node-gold" cx="432" cy="40" r="4.6"/>
+  </svg>
+
   <hr class="rule">
 
   <section class="signup" id="keep-me-posted">
     <div>
       <p class="eyebrow">Get in touch</p>
       <h2>Ask for a taste</h2>
-      <p class="caveat">In this pilot phase, we're taking on only a small number of selected
+      <p class="caveat"><strong>Companies:</strong> in this pilot phase, we're taking on only a small number of selected
          companies, at no cost — an early look at technology that isn't on the market yet. You'll work
          directly with me, and your problem can help shape what the system becomes.
          <a class="inline" href="mailto:michal@oddfusion.ai?subject=Pilot%20request">Ask to join the pilot</a>.</p>
-      <p class="caveat">You don't need to share anything confidential. Every industry has
+      <p class="caveat"><strong>Confidentiality:</strong> you don't need to share anything confidential. Every industry has
          well-known problems that are still waiting for a better answer — bring one of those.
          Your results stay yours: we keep them confidential and share nothing without your
          permission. There's nothing to lose.</p>
+      <p class="eyebrow eyebrow-sub">What I'm looking for</p>
       <p class="caveat"><strong>Investors and business partners:</strong> the core technology is
          built and working. Building it is where my strength lies. Go-to-market is a different
          discipline, and I want to get it right — so I'd rather bring in partners who know it well
