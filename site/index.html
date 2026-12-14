@@ -103,6 +103,16 @@ text-wrap:balance;}
 .prose p{color:var(--ink-soft)}
 .prose strong{color:var(--ink);font-weight:500}
 
+.stage-now{fill:none;stroke:var(--plasma);stroke-width:2.2;opacity:.45}
+.idea{fill:var(--line);opacity:.8}
+.idea-gold{fill:var(--gold)}
+.band.taste{margin:30px 0 4px}
+.steps{list-style:none;margin-top:22px}
+.steps li{color:var(--ink-soft)}
+.steps li + li{margin-top:12px}
+.inline{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--gold)}
+.inline:hover{color:var(--plasma);border-color:var(--plasma)}
+
 .pull{
   font-family:"IBM Plex Serif",Georgia,serif;
   font-size:1.28rem;line-height:1.5;color:var(--ink);
@@ -168,6 +178,9 @@ footer a:hover{border-color:var(--gold)}
   .stage-done{stroke-width:4}
   .stage-todo{stroke-width:2.6}
   .stage-tick{stroke-width:2.6;r:6}
+  .stage-now{stroke-width:4}
+  .idea{r:2.4}
+  .idea-gold{r:3.4}
   .credo{padding:44px 0;max-width:none;font-size:1.35rem}
   .prose h2{font-size:1.35rem}
   .signup{grid-template-columns:1fr;gap:32px;padding:48px 0 60px}
@@ -368,7 +381,8 @@ footer a:hover{border-color:var(--gold)}
 
   <svg class="band" viewBox="0 0 460 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <path class="stage-done" d="M22,34 H126"/>
-    <path class="stage-todo" d="M126,34 H438"/>
+    <path class="stage-todo" d="M182,34 H438"/>
+    <path class="stage-now" d="M126,34 H182"/>
     <circle class="seed" cx="22" cy="34" r="4"/>
     <circle class="nugget" cx="126" cy="34" r="5"/>
     <circle class="stage-tick" cx="230" cy="34" r="4"/>
@@ -376,9 +390,210 @@ footer a:hover{border-color:var(--gold)}
     <circle class="stage-tick" cx="438" cy="34" r="4"/>
   </svg>
 
-  <p class="credo">This is no longer a vision. We have a working MVP. In a first run it produced
-     more than 1,300 distinct directions on a single problem in a few hours — and that was one
-     stage of the process.</p>
+  <p class="credo">This is no longer a vision. The first stage — finding the idea no one has
+     had yet — already works, and companies can ask for a taste. Next, we're teaching the
+     system to draw: sketches and diagrams that turn ideas into concrete engineering
+     solutions.</p>
+
+  <hr class="rule">
+
+  <section class="prose" id="a-small-taste">
+    <h2>A small taste</h2>
+    <p>Here is one quick run — a small taste, not the system at full strength.</p>
+
+    <ol class="steps">
+      <li><strong>The request.</strong> An aspiring founder wanted a startup idea in bringing AI
+          into companies — one that a single developer could build.</li>
+      <li><strong>Breaking it down.</strong> A request this broad isn't run as one question. We
+          first broke it into many possible sub-problems, then chose just one: helping companies
+          tell, before they invest, whether an AI implementation will really work.</li>
+      <li><strong>The run.</strong> A very short run — a few hundred journeys — produced
+          171 ideas.</li>
+      <li><strong>Judging.</strong> Each idea was then judged on 13 criteria, among them how
+          unexpected it is, how original, and what it offers over the best alternative.</li>
+    </ol>
+
+    <svg class="band taste" viewBox="0 0 460 128" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <circle class="idea" cx="373.8" cy="39.7" r="1.9"/>
+      <circle class="idea" cx="366.5" cy="44.6" r="1.9"/>
+      <circle class="idea" cx="380.6" cy="46.2" r="1.9"/>
+      <circle class="idea" cx="374.6" cy="47.5" r="1.9"/>
+      <circle class="idea" cx="376.6" cy="43.4" r="1.9"/>
+      <circle class="idea" cx="386.8" cy="45.2" r="1.9"/>
+      <circle class="idea" cx="212.1" cy="116.7" r="1.9"/>
+      <circle class="idea" cx="206.3" cy="115.8" r="1.9"/>
+      <circle class="idea" cx="214.7" cy="112.3" r="1.9"/>
+      <circle class="idea" cx="208.9" cy="108.3" r="1.9"/>
+      <circle class="idea" cx="209.8" cy="113.2" r="1.9"/>
+      <circle class="idea" cx="380.3" cy="113.6" r="1.9"/>
+      <circle class="idea" cx="379.4" cy="108.3" r="1.9"/>
+      <circle class="idea" cx="383.8" cy="109.3" r="1.9"/>
+      <circle class="idea" cx="372.8" cy="113.3" r="1.9"/>
+      <circle class="idea" cx="374.1" cy="106.2" r="1.9"/>
+      <circle class="idea-gold" cx="209.4" cy="58.6" r="2.8"/>
+      <circle class="idea" cx="209.5" cy="67.8" r="1.9"/>
+      <circle class="idea" cx="212.6" cy="63.5" r="1.9"/>
+      <circle class="idea" cx="216.6" cy="57.7" r="1.9"/>
+      <circle class="idea" cx="206.8" cy="63.9" r="1.9"/>
+      <circle class="idea" cx="203.7" cy="60.2" r="1.9"/>
+      <circle class="idea" cx="327.1" cy="60.8" r="1.9"/>
+      <circle class="idea" cx="333.1" cy="60.3" r="1.9"/>
+      <circle class="idea" cx="328.2" cy="56.2" r="1.9"/>
+      <circle class="idea" cx="318.2" cy="60.6" r="1.9"/>
+      <circle class="idea" cx="139.9" cy="53.7" r="1.9"/>
+      <circle class="idea" cx="151.3" cy="56.7" r="1.9"/>
+      <circle class="idea" cx="146.3" cy="55.1" r="1.9"/>
+      <circle class="idea" cx="133.6" cy="55.0" r="1.9"/>
+      <circle class="idea" cx="138.3" cy="49.6" r="1.9"/>
+      <circle class="idea" cx="75.6" cy="48.6" r="1.9"/>
+      <circle class="idea" cx="79.8" cy="51.9" r="1.9"/>
+      <circle class="idea" cx="72.1" cy="55.8" r="1.9"/>
+      <circle class="idea" cx="83.3" cy="46.6" r="1.9"/>
+      <circle class="idea" cx="435.4" cy="106.7" r="1.9"/>
+      <circle class="idea" cx="431.4" cy="109.0" r="1.9"/>
+      <circle class="idea" cx="434.2" cy="112.3" r="1.9"/>
+      <circle class="idea" cx="281.7" cy="60.9" r="1.9"/>
+      <circle class="idea" cx="283.5" cy="65.0" r="1.9"/>
+      <circle class="idea" cx="292.2" cy="62.4" r="1.9"/>
+      <circle class="idea" cx="277.6" cy="59.9" r="1.9"/>
+      <circle class="idea" cx="288.7" cy="65.3" r="1.9"/>
+      <circle class="idea" cx="287.9" cy="59.0" r="1.9"/>
+      <circle class="idea" cx="160.9" cy="20.1" r="1.9"/>
+      <circle class="idea" cx="157.0" cy="24.4" r="1.9"/>
+      <circle class="idea" cx="162.6" cy="24.5" r="1.9"/>
+      <circle class="idea" cx="166.7" cy="17.0" r="1.9"/>
+      <circle class="idea" cx="155.8" cy="18.0" r="1.9"/>
+      <circle class="idea" cx="166.9" cy="25.7" r="1.9"/>
+      <circle class="idea" cx="132.7" cy="86.7" r="1.9"/>
+      <circle class="idea" cx="143.8" cy="88.7" r="1.9"/>
+      <circle class="idea" cx="125.0" cy="86.7" r="1.9"/>
+      <circle class="idea" cx="135.2" cy="93.1" r="1.9"/>
+      <circle class="idea" cx="129.8" cy="94.6" r="1.9"/>
+      <circle class="idea" cx="121.6" cy="92.4" r="1.9"/>
+      <circle class="idea" cx="126.3" cy="92.2" r="1.9"/>
+      <circle class="idea" cx="125.3" cy="96.8" r="1.9"/>
+      <circle class="idea" cx="354.7" cy="93.0" r="1.9"/>
+      <circle class="idea" cx="351.7" cy="88.8" r="1.9"/>
+      <circle class="idea" cx="347.1" cy="92.2" r="1.9"/>
+      <circle class="idea" cx="353.6" cy="99.1" r="1.9"/>
+      <circle class="idea" cx="355.7" cy="85.8" r="1.9"/>
+      <circle class="idea" cx="339.5" cy="98.9" r="1.9"/>
+      <circle class="idea" cx="341.4" cy="87.8" r="1.9"/>
+      <circle class="idea" cx="317.0" cy="45.3" r="1.9"/>
+      <circle class="idea" cx="316.5" cy="40.8" r="1.9"/>
+      <circle class="idea" cx="311.2" cy="42.5" r="1.9"/>
+      <circle class="idea" cx="322.7" cy="42.3" r="1.9"/>
+      <circle class="idea" cx="219.4" cy="92.6" r="1.9"/>
+      <circle class="idea" cx="218.0" cy="87.7" r="1.9"/>
+      <circle class="idea" cx="228.8" cy="92.1" r="1.9"/>
+      <circle class="idea" cx="221.6" cy="84.4" r="1.9"/>
+      <circle class="idea" cx="236.3" cy="88.3" r="1.9"/>
+      <circle class="idea" cx="222.7" cy="95.9" r="1.9"/>
+      <circle class="idea" cx="223.7" cy="88.7" r="1.9"/>
+      <circle class="idea" cx="420.7" cy="76.5" r="1.9"/>
+      <circle class="idea" cx="259.8" cy="17.6" r="1.9"/>
+      <circle class="idea" cx="264.3" cy="17.3" r="1.9"/>
+      <circle class="idea" cx="267.3" cy="13.1" r="1.9"/>
+      <circle class="idea" cx="263.2" cy="11.5" r="1.9"/>
+      <circle class="idea" cx="269.9" cy="16.8" r="1.9"/>
+      <circle class="idea" cx="263.4" cy="21.8" r="1.9"/>
+      <circle class="idea" cx="250.4" cy="40.2" r="1.9"/>
+      <circle class="idea" cx="244.9" cy="40.8" r="1.9"/>
+      <circle class="idea" cx="248.2" cy="36.3" r="1.9"/>
+      <circle class="idea" cx="241.9" cy="36.4" r="1.9"/>
+      <circle class="idea" cx="254.1" cy="37.0" r="1.9"/>
+      <circle class="idea" cx="254.5" cy="41.4" r="1.9"/>
+      <circle class="idea" cx="293.5" cy="85.2" r="1.9"/>
+      <circle class="idea" cx="299.3" cy="89.7" r="1.9"/>
+      <circle class="idea" cx="287.6" cy="90.0" r="1.9"/>
+      <circle class="idea" cx="309.4" cy="109.8" r="1.9"/>
+      <circle class="idea" cx="315.2" cy="110.2" r="1.9"/>
+      <circle class="idea" cx="301.6" cy="109.7" r="1.9"/>
+      <circle class="idea" cx="88.0" cy="92.9" r="1.9"/>
+      <circle class="idea" cx="80.5" cy="91.4" r="1.9"/>
+      <circle class="idea" cx="94.4" cy="90.7" r="1.9"/>
+      <circle class="idea" cx="91.2" cy="87.9" r="1.9"/>
+      <circle class="idea" cx="103.7" cy="98.3" r="1.9"/>
+      <circle class="idea" cx="84.2" cy="88.0" r="1.9"/>
+      <circle class="idea" cx="94.6" cy="96.0" r="1.9"/>
+      <circle class="idea" cx="98.2" cy="87.2" r="1.9"/>
+      <circle class="idea-gold" cx="322.8" cy="18.9" r="2.8"/>
+      <circle class="idea" cx="320.1" cy="13.3" r="1.9"/>
+      <circle class="idea" cx="326.3" cy="16.0" r="1.9"/>
+      <circle class="idea" cx="317.6" cy="19.0" r="1.9"/>
+      <circle class="idea" cx="34.1" cy="58.9" r="1.9"/>
+      <circle class="idea" cx="37.8" cy="62.4" r="1.9"/>
+      <circle class="idea" cx="43.6" cy="60.3" r="1.9"/>
+      <circle class="idea" cx="29.9" cy="62.6" r="1.9"/>
+      <circle class="idea" cx="37.7" cy="56.7" r="1.9"/>
+      <circle class="idea" cx="33.7" cy="65.4" r="1.9"/>
+      <circle class="idea" cx="111.9" cy="20.5" r="1.9"/>
+      <circle class="idea" cx="122.8" cy="17.7" r="1.9"/>
+      <circle class="idea" cx="106.8" cy="20.8" r="1.9"/>
+      <circle class="idea" cx="110.9" cy="14.1" r="1.9"/>
+      <circle class="idea" cx="115.1" cy="16.5" r="1.9"/>
+      <circle class="idea" cx="115.8" cy="22.7" r="1.9"/>
+      <circle class="idea" cx="103.5" cy="17.2" r="1.9"/>
+      <circle class="idea-gold" cx="402.9" cy="11.9" r="2.8"/>
+      <circle class="idea" cx="406.5" cy="15.5" r="1.9"/>
+      <circle class="idea" cx="398.4" cy="13.7" r="1.9"/>
+      <circle class="idea" cx="398.7" cy="19.2" r="1.9"/>
+      <circle class="idea" cx="394.8" cy="9.1" r="1.9"/>
+      <circle class="idea" cx="392.5" cy="15.8" r="1.9"/>
+      <circle class="idea" cx="410.6" cy="11.7" r="1.9"/>
+      <circle class="idea" cx="184.1" cy="45.1" r="1.9"/>
+      <circle class="idea" cx="191.9" cy="41.8" r="1.9"/>
+      <circle class="idea" cx="189.8" cy="37.7" r="1.9"/>
+      <circle class="idea" cx="189.7" cy="45.5" r="1.9"/>
+      <circle class="idea" cx="196.7" cy="42.9" r="1.9"/>
+      <circle class="idea" cx="160.6" cy="70.6" r="1.9"/>
+      <circle class="idea" cx="154.9" cy="72.0" r="1.9"/>
+      <circle class="idea" cx="159.5" cy="74.8" r="1.9"/>
+      <circle class="idea" cx="262.1" cy="115.2" r="1.9"/>
+      <circle class="idea" cx="261.7" cy="110.6" r="1.9"/>
+      <circle class="idea" cx="256.3" cy="113.0" r="1.9"/>
+      <circle class="idea" cx="257.7" cy="107.7" r="1.9"/>
+      <circle class="idea" cx="261.7" cy="105.4" r="1.9"/>
+      <circle class="idea" cx="251.7" cy="105.7" r="1.9"/>
+      <circle class="idea" cx="167.6" cy="101.5" r="1.9"/>
+      <circle class="idea" cx="165.8" cy="107.0" r="1.9"/>
+      <circle class="idea" cx="170.1" cy="105.5" r="1.9"/>
+      <circle class="idea" cx="16.9" cy="21.2" r="1.9"/>
+      <circle class="idea" cx="11.9" cy="25.2" r="1.9"/>
+      <circle class="idea" cx="20.2" cy="25.5" r="1.9"/>
+      <circle class="idea" cx="123.5" cy="112.8" r="1.9"/>
+      <circle class="idea" cx="133.3" cy="114.5" r="1.9"/>
+      <circle class="idea" cx="128.8" cy="113.2" r="1.9"/>
+      <circle class="idea" cx="125.1" cy="108.5" r="1.9"/>
+      <circle class="idea" cx="129.4" cy="105.6" r="1.9"/>
+      <circle class="idea" cx="82.7" cy="112.3" r="1.9"/>
+      <circle class="idea" cx="77.6" cy="112.8" r="1.9"/>
+      <circle class="idea" cx="80.6" cy="116.5" r="1.9"/>
+      <circle class="idea" cx="89.3" cy="110.9" r="1.9"/>
+      <circle class="idea" cx="81.3" cy="106.2" r="1.9"/>
+      <circle class="idea" cx="89.7" cy="115.3" r="1.9"/>
+      <circle class="idea" cx="36.6" cy="96.0" r="1.9"/>
+      <circle class="idea" cx="40.8" cy="100.2" r="1.9"/>
+      <circle class="idea" cx="67.2" cy="71.0" r="1.9"/>
+      <circle class="idea" cx="76.6" cy="72.3" r="1.9"/>
+      <circle class="idea" cx="71.5" cy="72.7" r="1.9"/>
+      <circle class="idea" cx="53.9" cy="31.8" r="1.9"/>
+      <circle class="idea" cx="65.4" cy="28.2" r="1.9"/>
+      <circle class="idea" cx="56.1" cy="25.9" r="1.9"/>
+      <circle class="idea" cx="220.1" cy="10.5" r="1.9"/>
+      <circle class="idea" cx="218.0" cy="17.3" r="1.9"/>
+      <circle class="idea" cx="231.5" cy="19.2" r="1.9"/>
+      <circle class="idea" cx="224.8" cy="17.7" r="1.9"/>
+      <circle class="idea" cx="220.3" cy="21.7" r="1.9"/>
+    </svg>
+
+    <p class="pull">171 ideas. 35 distinct solution families. From a few hundred journeys.</p>
+
+    <p>The same process can run thousands or millions of journeys, on every sub-problem — and
+       the further the ideas travel, the more original the ground they reach.</p>
+
+    <p>Companies can <a class="inline" href="#keep-me-posted">ask to see the full results</a>.</p>
+  </section>
 
   <hr class="rule">
 
@@ -394,15 +609,15 @@ footer a:hover{border-color:var(--gold)}
 
   <section class="signup" id="keep-me-posted">
     <div>
-      <h2>Ask to be kept in the loop</h2>
-      <p class="caveat">Access is limited, and we can't say yet when it will open — it may be a
-         while. Write to me and I'll be in touch when there's something real to show.</p>
+      <h2>Ask for a taste</h2>
+      <p class="caveat">Full access is still limited, but companies can ask for a taste. Write to
+         me and I'll be in touch.</p>
     </div>
 
     <div>
       <a class="mailto" href="mailto:michal@oddfusion.ai?subject=ODD%20FUSION">michal@oddfusion.ai</a>
-      <p class="hint">Tell me who you are and what caught your interest — investor, potential
-         partner, or just passing it on.</p>
+      <p class="hint">Tell me who you are and what caught your interest — a company with a
+         problem worth solving, an investor, a potential partner, or just passing it on.</p>
     </div>
   </section>
 
